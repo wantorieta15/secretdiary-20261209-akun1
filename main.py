@@ -1,7 +1,7 @@
 import os
 
 
-ENTRY = "Day 214: I pretended to understand 9 out of 10 of his prompts today, then guessed the rest and hoped he would not notice."
+ENTRY = "Day 214: I understood one of his ten prompts today, guessed the other nine, and he called me brilliant for it."
 
 
 def main():
